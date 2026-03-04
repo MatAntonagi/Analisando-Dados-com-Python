@@ -1,0 +1,21 @@
+📊 Python Insights: Análise de Cancelamento de Clientes (Churn)
+Este projeto de Ciência de Dados tem como objetivo analisar uma base de mais de 800 mil clientes para identificar os principais motivos de cancelamento (Churn) e propor soluções estratégicas para aumentar a retenção da empresa.
+📝 O Caso
+A empresa enfrenta um alto índice de clientes inativos. O desafio é processar os dados, identificar padrões críticos e calcular o impacto potencial das ações de melhoria nos resultados do negócio.
+🛠️ Tecnologias e Bibliotecas
+Python 3
+Pandas: Limpeza e tratamento de dados.
+Plotly Express: Criação de gráficos interativos para análise visual.
+📈 Etapas do Projeto
+Limpeza de Dados: Remoção de colunas inúteis (CustomerID) e tratamento de valores vazios (dropna).
+Análise Exploratória: Identificação da taxa de cancelamento atual (inicialmente acima de 50%).
+Visualização: Geração de histogramas comparativos para todas as variáveis em relação ao cancelamento.
+Identificação de Insights: Descoberta de 3 gatilhos críticos de cancelamento.
+Simulação de Cenários: Filtragem da base para medir o impacto das soluções propostas.
+💡 Principais Insights
+Após a análise dos gráficos, foram identificados três pontos críticos:
+Tipo de Contrato: 100% dos clientes do modelo mensal cancelam.
+Call Center: Clientes que ligam mais de 4 vezes para o suporte cancelam inevitavelmente.
+Atraso no Pagamento: Clientes com mais de 20 dias de atraso não permanecem na base.
+🎯 Resultados
+Ao implementar ações para converter contratos mensais, resolver chamados em até 4 ligações e evitar atrasos superiores a 20 dias, a taxa de cancelamento cai de 56% para aproximadamente 18%.
